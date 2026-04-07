@@ -1,0 +1,8 @@
+{
+  "id": "kaguildsproxy",
+  "name": "KaGuildsProxy",
+  "version": "1.0-SNAPSHOT",
+  "description": "Cross-server guild tell for KaGuilds",
+  "main": "org.katacr.kaguildsproxy.velocity.KaGuildsProxyVelocity",
+  "dependencies": []
+}

@@ -1,0 +1,5 @@
+name: KaGuildsProxy
+version: 1.0-SNAPSHOT
+main: org.katacr.kaguildsproxy.bungee.KaGuildsProxyBungee
+author: Katacr
+description: Cross-server guild tell for KaGuilds
